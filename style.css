@@ -1,0 +1,346 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.main-cont{
+    width: 100%;
+    /* height: 100vh; */
+    background-color: white;
+    border: 25px solid plum;
+}
+.sects{
+    width: 100%;
+    height: 100%;
+}
+
+.set0{
+    width: 100%;
+    height: 25%;
+}
+
+.sec1{
+    width: 100%;
+    height: 100%;
+    background-color: white;
+}
+.imh5{
+    padding: 15px;
+    letter-spacing: 10px;
+    text-align: center;
+}
+.imh1{
+    font-size: 40px;
+    padding: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.imh2{
+    position: absolute;
+    top: 230px;
+    left: 60px;
+    color: white;
+}
+.imbtn-1{
+    position: absolute;
+    top: 420px;
+    left: 60px;
+    padding: 8px;
+    background-color: transparent;
+    color: white;
+    border: none;
+    border: 1px solid white;
+}
+
+.sec2{
+    width: 100%;
+    height: 100%;
+}
+.img1{
+    width: 100%;
+    height: 310px;
+    padding: 20px;
+    border-radius: 30px;
+}
+.imh2-two{
+    position: absolute;
+    top: 540px;
+    left: 60px;
+    color: white;
+}
+.imbtn-1-two{
+    position: absolute;
+    top: 730px;
+    left: 60px;
+    padding: 8px;
+    background-color: transparent;
+    color: white;
+    border: none;
+    border: 1px solid white;
+}
+
+.imh2-three{
+    position: absolute;
+    top: 860px;
+    left: 60px;
+    color: white;
+}
+.imbtn-1-three{
+    position: absolute;
+    top: 1050px;
+    left: 60px;
+    padding: 8px;
+    background-color: transparent;
+    color: white;
+    border: none;
+    border: 1px solid white;
+}
+
+.imh2-four{
+    position: absolute;
+    top: 1170px;
+    left: 60px;
+    color: white;
+}
+.imbtn-1-four{
+    position: absolute;
+    top: 1360px;
+    left: 60px;
+    padding: 8px;
+    background-color: transparent;
+    color: white;
+    border: none;
+    border: 1px solid white;
+}
+
+.child-1{
+    width: 100%;
+    height: 100%;
+}
+.sec3{
+    width: 100%;
+    height: 75%;
+}
+
+.imh2-child3-one{
+    position: absolute;
+    top: 1480px;
+    left: 60px;
+    color: white;
+}
+.imbtn-1-child3-one{
+    position: absolute;
+    top: 1670px;
+    left: 60px;
+    padding: 8px;
+    background-color: transparent;
+    color: white;
+    border: none;
+    border: 1px solid white;
+}
+
+.imh2-child3-two{
+    position: absolute;
+    top: 1790px;
+    left: 60px;
+    color: white;
+}
+.imbtn-1-child3-two{
+    position: absolute;
+    top: 1990px;
+    left: 60px;
+    padding: 8px;
+    background-color: transparent;
+    color: white;
+    border: none;
+    border: 1px solid white;
+}
+
+@media (min-width:768px) {
+    .img1{
+    width: 100%;
+    height: 410px;
+    padding: 20px;
+    border-radius: 30px;
+}
+
+.imh2{
+    position: absolute;
+    top: 200px;
+}
+.imbtn-1{
+    position: absolute;
+    top: 460px;
+}
+
+.imh2-two{
+    position: absolute;
+    top: 600px;
+}
+.imbtn-1-two{
+    position: absolute;
+    top: 870px;
+}
+
+.imh2-three{
+    position: absolute;
+    top: 1020px;
+}
+.imbtn-1-three{
+    position: absolute;
+    top: 1280px;
+}
+
+.imh2-four{
+    position: absolute;
+    top: 1440px;
+}
+.imbtn-1-four{
+    position: absolute;
+    top: 1700px;
+}
+
+.imh2-child3-one{
+    position: absolute;
+    top: 1850px;
+}
+.imbtn-1-child3-one{
+    position: absolute;
+    top: 2120px;
+}
+.imh2-child3-two{
+    position: absolute;
+    top: 2260px;
+}
+.imbtn-1-child3-two{
+    position: absolute;
+    top: 2530px;
+}
+}
+
+@media (min-width:1024px) {
+.img1{
+    width: 100%;
+    height: 410px;
+    padding: 20px;
+    border-radius: 30px;
+}
+
+.imh2{
+    position: absolute;
+    top: 200px;
+}
+.imbtn-1{
+    position: absolute;
+    top: 460px;
+}
+
+.imh2-two{
+    position: absolute;
+    top: 600px;
+}
+.imbtn-1-two{
+    position: absolute;
+    top: 870px;
+}
+
+.imh2-three{
+    position: absolute;
+    top: 1020px;
+}
+.imbtn-1-three{
+    position: absolute;
+    top: 1280px;
+}
+
+.imh2-four{
+    position: absolute;
+    top: 1020px;
+}
+.imbtn-1-four{
+    position: absolute;
+    top: 1290px;
+}
+
+.imh2-child3-one{
+    position: absolute;
+    top: 1430px;
+}
+.imbtn-1-child3-one{
+    position: absolute;
+    top: 1700px;
+}
+.imh2-child3-two{
+    position: absolute;
+    top: 1430px;
+    left: 550px;
+}
+.imbtn-1-child3-two{
+    position: absolute;
+    top: 1700px;
+    left: 550px;
+}
+.sec3{
+    width: 100%;
+    height: 100%;
+    display: flex;
+}
+.child3-1{
+    width: 100%;
+    height: 100%;
+}
+.child3-2{
+    width: 100%;
+    height: 100%;
+}
+
+.parent-sec2{
+    display: flex;
+    width: 100%;
+    height: 100%;
+}
+
+.child-1{
+    width: 100%;
+    height: 100%;
+}
+.child-2{
+    width: 100%;
+    height: 100%;
+}
+.imh2-two{
+    position: absolute;
+    top: 600px;
+}
+.imbtn-1-two{
+    position: absolute;
+    top: 870px;
+}
+
+.imh2-three{
+    position: absolute;
+    top: 600px;
+    left: 550px;
+}
+.imbtn-1-three{
+    position: absolute;
+    top: 870px;
+    left: 550px;
+}
+}
+
+@media (min-width:1280px) {
+
+.imh2-child3-two{
+    left: 800px;
+}
+.imbtn-1-child3-two{
+    left: 800px;
+}
+.imh2-three{
+    left: 800px;
+}
+.imbtn-1-three{
+    left: 800px;
+}
+}
